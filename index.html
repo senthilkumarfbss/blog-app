@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dev Notes — A Software Engineer's Blog</title>
+  <meta name="description" content="Notes on software engineering, system design, and developer tooling." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="logo">&lt;dev-notes /&gt;</a>
+      <nav class="nav">
+        <a href="#/">Posts</a>
+        <a href="#/about">About</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <!-- Content is rendered here by js/app.js -->
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Senthilkumar Nanthagopal · Built with plain HTML, CSS &amp; JavaScript</p>
+    </div>
+  </footer>
+
+  <!-- Blog post data first, then the app that renders it -->
+  <script src="js/posts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
